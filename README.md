@@ -1,14 +1,14 @@
-# CS 12-Week Learning Journey
+# CS Foundation Learning Journey
 
-A 12-week journey to rebuild my computer science foundations, improve independent programming skills, and explore game development.
+A structured journey to rebuild my computer science foundations, strengthen data structures and algorithms, build portfolio projects, and prepare for graduate study in Computer Science.
 
 ## Goals
 
-- Rebuild C++ programming fundamentals.
-- Strengthen data structures and algorithms.
+- Rebuild C++ programming fundamentals (pointers, references, memory, OOP, STL).
+- Implement core data structures and algorithms from scratch.
 - Develop independent problem-solving and debugging skills.
-- Learn Python fundamentals.
-- Explore game programming and build a small playable game.
+- Build a C++ Data Structures & Algorithms Visualizer.
+- Learn discrete mathematics and CS core concepts.
 - Practice Git, GitHub, and technical documentation.
 
 ## Learning Principles
@@ -23,24 +23,29 @@ A 12-week journey to rebuild my computer science foundations, improve independen
 
 ```text
 cs-12-week-journey/
-├── cpp/                # C++ programming exercises
+├── cpp/
+│   ├── phase1/         # Phase 1 exercises (w01–w09)
+│   └── week01–03/      # Earlier practice (Nov 2026, archived)
 ├── data-structures/    # Data structure implementations
 ├── algorithms/         # Algorithm practice
 ├── python/             # Python fundamentals
-├── game-project/       # Small game project
+├── game-project/       # Game-related experiments
 └── weekly-reviews/     # Weekly progress reports
 ```
 
-## Progress
+## Phase 1 Progress (2026/12/16 – 2027/02/20)
 
-| Week | Focus | Status |
-|---|---|---|
-| 01 | C++ diagnostics, environment, Git | In progress |
-| 02 | Functions, arrays, strings | Not started |
-| 03 | Pointers, references, memory | Not started |
-| 04 | Structs, classes, OOP, STL | Not started |
-| 05–08 | Data structures and algorithms | Not started |
-| 09–12 | Game programming and final project | Not started |
+| Week | Dates | Focus | Status |
+|---|---|---|---|
+| W1 | 12/16–12/22 | Memory, pointers, references, Big O basics | In progress |
+| W2 | 12/23–12/29 | Dynamic memory, classes, linked list | Not started |
+| W3 | 12/30–01/05 | Stack, queue, deque | Not started |
+| W4 | 01/06–01/12 | Searching, sorting, recursion | Not started |
+| W5 | 01/13–01/19 | Trees, heaps, hashing | Not started |
+| W6 | 01/20–01/26 | Graphs, BFS/DFS, problem-solving patterns | Not started |
+| W7 | 01/27–02/02 | Backtracking, basic DP, discrete math | Not started |
+| W8 | 02/03–02/09 | CS core: architecture, OS, networks, databases | Not started |
+| W9 | 02/10–02/20 | Software engineering, integration, final assessment | Not started |
 
 ## Long-Term Goal
 

@@ -8,7 +8,7 @@ int main() {
     cout << p << endl;
 
     int& r = x;
-    int& r2 = nullptr;  // (B) 把註解拿掉,看編譯器怎麼說
+    // int& r2 = nullptr;  // (B) 把註解拿掉,看編譯器怎麼說
 
     p = &x;
     p = &y;                // (C) pointer 改指向 y

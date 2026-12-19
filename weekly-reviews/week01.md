@@ -18,3 +18,9 @@
 - Grad school prep:
 - Biggest problem:
 - Next week (max 3 goals):
+
+### Day 2 (12/18–12/19)
+- Learned: pointer & array, stack vs heap, new/delete, dangling pointer, memory leak, double free, Big O basics
+- Wrote: day2_warmup, day2_array_pointer, day2_experiment, day2_dangling, day2_heap, day2_q2_fix
+- Most confusing: dangling pointer vs memory leak (opposite problems)
+- Mistake I learned from: in swapPtr I wrote *b = *a instead of *b = temp; traced variables to find it

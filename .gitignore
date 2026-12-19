@@ -1,5 +1,12 @@
+*
+!*/
+!*.*
+!Makefile
+!LICENSE
+
 .DS_Store
 *.out
 *.dSYM/
 build/
 .vscode/
+tempCodeRunnerFile*

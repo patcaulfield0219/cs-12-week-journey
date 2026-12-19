@@ -24,3 +24,9 @@
 - Wrote: day2_warmup, day2_array_pointer, day2_experiment, day2_dangling, day2_heap, day2_q2_fix
 - Most confusing: dangling pointer vs memory leak (opposite problems)
 - Mistake I learned from: in swapPtr I wrote *b = *a instead of *b = temp; traced variables to find it
+
+### Day 3 (12/19)
+- Learned: vector internals (size/capacity/reallocation), amortized O(1), pointer invalidation, const reference parameters, scope & shadowing
+- Wrote: day3_wordcount, day3_vector, day3_const, day3_scope
+- Most confusing: telling dangling / leak / use-after-free / mismatched delete apart
+- Mistake I learned from: thought a const violation was a runtime bug; it is a compile-time error

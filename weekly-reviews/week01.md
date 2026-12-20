@@ -30,3 +30,9 @@
 - Wrote: day3_wordcount, day3_vector, day3_const, day3_scope
 - Most confusing: telling dangling / leak / use-after-free / mismatched delete apart
 - Mistake I learned from: thought a const violation was a runtime bug; it is a compile-time error
+
+### Day 4 (12/20)
+- Learned: problem-solving process, Two Sum (brute force O(n^2) -> map O(n log n)), space complexity, set
+- Solved: LeetCode 1 Two Sum, AtCoder ABC085 B Kagami Mochi (AC)
+- Most confusing: how to read a value from a map; space complexity
+- Mistake I learned from: misread the AtCoder problem; the samples passed only because they were already sorted

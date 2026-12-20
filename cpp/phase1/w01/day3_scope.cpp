@@ -13,7 +13,7 @@ int main() {
     for (int i = 0; i < 3; i++) {
         int y = i * 10;
     }
-    cout << i << " " << y << endl;   // (3)
+    // cout << i << " " << y << endl;   // (3)
 
     int* p = nullptr;
     {

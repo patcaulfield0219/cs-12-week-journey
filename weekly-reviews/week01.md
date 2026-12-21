@@ -36,3 +36,9 @@
 - Solved: LeetCode 1 Two Sum, AtCoder ABC085 B Kagami Mochi (AC)
 - Most confusing: how to read a value from a map; space complexity
 - Mistake I learned from: misread the AtCoder problem; the samples passed only because they were already sorted
+
+### Day 5 (12/21)
+- Learned: memory error retest, aliasing, off-by-one, const with pointers (const int* / int* const), digit-sum complexity
+- Solved: AtCoder ABC083 B Some Sums (AC)
+- Most confusing: aliasing (setting one pointer to nullptr does not fix the other)
+- Mistake I learned from: missed the double free in (a) and the use-after-free through the other pointer in (e)

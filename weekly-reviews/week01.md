@@ -42,3 +42,17 @@
 - Solved: AtCoder ABC083 B Some Sums (AC)
 - Most confusing: aliasing (setting one pointer to nullptr does not fix the other)
 - Mistake I learned from: missed the double free in (a) and the use-after-free through the other pointer in (e)
+
+## Weekly Summary (12/25, after Checkpoint)
+- Completed: memory model, pointers/references/const, stack vs heap, new/delete, memory errors, vector internals, amortized analysis, Big O basics; dynamic array from scratch
+- Actual hours: ~12-14 (target 20-25)
+- Mastered (Level 3): pointer/reference tracing, parameter passing, scope, memory error detection, map/string/sstream, Two Sum, basic Big O
+- Not yet mastered: loops with varying inner counts (L1), space complexity (L1), larger from-scratch programs (L2)
+- Code / projects: LeetCode Two Sum; AtCoder Kagami Mochi, Some Sums, Coins (AC); checkpoint_dynarray
+- Portfolio progress: not started (planned for Week 2)
+- Grad school prep: not started (GPA and IELTS check carried over)
+- Biggest problem: not enough hours; worry about falling behind
+- Next week (max 3 goals):
+  1. Singly linked list from scratch with tests
+  2. Time + space complexity with reasons for every exercise
+  3. Decide visualizer architecture; confirm GPA and IELTS validity
